@@ -6,7 +6,7 @@
         {
             <div class="carousel-item @_activeValue">
                 @(_activeValue = string.Empty)
-                <h5>@loc.LocationName</h5>
+                <h4>@loc.LocationName</h4>
                 <div class="card-group">
                     @foreach (var dailyForecast in loc.DailyForecasts.Take(6))
                     {

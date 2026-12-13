@@ -24,6 +24,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimeAndTemperature", "TimeA
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimeAndTemperature.Client", "TimeAndTemperature\TimeAndTemperature.Client\TimeAndTemperature.Client.csproj", "{20033154-DE9E-403F-967B-EF1D05AFCEC3}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimeAndTemperatureTests", "Tests\TimeAndTemperatureTests\TimeAndTemperatureTests.csproj", "{C9B72EE4-258C-4920-97A2-36BDB1A85BEB}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -58,12 +60,17 @@ Global
 		{20033154-DE9E-403F-967B-EF1D05AFCEC3}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{20033154-DE9E-403F-967B-EF1D05AFCEC3}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{20033154-DE9E-403F-967B-EF1D05AFCEC3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9B72EE4-258C-4920-97A2-36BDB1A85BEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9B72EE4-258C-4920-97A2-36BDB1A85BEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9B72EE4-258C-4920-97A2-36BDB1A85BEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9B72EE4-258C-4920-97A2-36BDB1A85BEB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{A5ABEED5-B98E-4736-A463-DDD3360D1A6A} = {3C2364DF-61A7-4F59-A6F0-7C909B6430CD}
+		{C9B72EE4-258C-4920-97A2-36BDB1A85BEB} = {3C2364DF-61A7-4F59-A6F0-7C909B6430CD}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {3EACECDB-1D08-46BA-B8F7-3E1E70266ED9}
